@@ -56,7 +56,8 @@ const data = {
       {group:'Allenamento',text:'1 yogurt + cereali tipo fiocchi di farro.',tag:'Post allenamento'},
       {group:'Pane e cereali',text:'Mandarino + 50 g di pane alle olive.'}
     ]
-  },
+  }
+};
 data.pasto1 = {
   title:'Pasto 1', note:'Pranzo e cena si possono scambiare nella stessa giornata. Per questo pasto scegli una fonte per ciascuna colonna: carboidrati + proteine + grassi + verdure. Le quantità e le porzioni sono quelle indicate nel piano.',
   groups:['Tutte','Esempi combinati','Idee con legumi','Idee con formaggi','Idee con carne bianca','Idee con pesce'],
