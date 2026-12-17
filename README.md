@@ -1,4 +1,4 @@
-# Il mio menù
+# La nostra alimentazione
 
 Web app statica e installabile per consultare le proposte del piano alimentare personale. Non usa database, login, API o servizi a pagamento; può essere pubblicata come progetto statico su Vercel Hobby.
 
